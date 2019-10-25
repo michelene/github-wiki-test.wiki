@@ -1,3 +1,3 @@
 # JavaScript Fundamentals
 ## JavaScript Call Stack
-* https://youtu.be/8aGhZQkoFbQ
+* What the Heck Is The Event Loop Anyway? | Phillip Roberts | JSConf EU https://youtu.be/8aGhZQkoFbQ
