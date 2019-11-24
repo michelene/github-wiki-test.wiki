@@ -1,4 +1,4 @@
-Welcome to the hrr-wiki-test wiki!
+Welcome to the github-wiki-test wiki!
 
 # YouTube Videos
-* https://github.com/michelene/hrr-wiki-test/wiki/Useful-YouTube-Videos
+* https://github.com/michelene/github-wiki-test/wiki/Useful-YouTube-Videos
